@@ -1,0 +1,17 @@
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\bin\Debug\net8.0\ClinicFlow.DataAccess.deps.json
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\bin\Debug\net8.0\ClinicFlow.DataAccess.dll
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\bin\Debug\net8.0\ClinicFlow.DataAccess.pdb
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\bin\Debug\net8.0\ClinicFlow.Entities.dll
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\bin\Debug\net8.0\ClinicFlow.Entities.pdb
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\obj\Debug\net8.0\ClinicFlow.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\obj\Debug\net8.0\ClinicFlow.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\obj\Debug\net8.0\ClinicFlow.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\obj\Debug\net8.0\ClinicFlow.DataAccess.AssemblyInfo.cs
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\obj\Debug\net8.0\ClinicFlow.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\obj\Debug\net8.0\ClinicFl.0E794F7E.Up2Date
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\obj\Debug\net8.0\ClinicFlow.DataAccess.dll
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\obj\Debug\net8.0\refint\ClinicFlow.DataAccess.dll
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\obj\Debug\net8.0\ClinicFlow.DataAccess.pdb
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\obj\Debug\net8.0\ref\ClinicFlow.DataAccess.dll
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\bin\Debug\net8.0\ClinicFlow.DataAccess.runtimeconfig.json
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.DataAccess\obj\Debug\net8.0\ClinicFlow.DataAccess.genruntimeconfig.cache

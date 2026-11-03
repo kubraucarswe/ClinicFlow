@@ -1,0 +1,11 @@
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.Entities\bin\Debug\net8.0\ClinicFlow.Entities.deps.json
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.Entities\bin\Debug\net8.0\ClinicFlow.Entities.dll
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.Entities\bin\Debug\net8.0\ClinicFlow.Entities.pdb
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.Entities\obj\Debug\net8.0\ClinicFlow.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.Entities\obj\Debug\net8.0\ClinicFlow.Entities.AssemblyInfoInputs.cache
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.Entities\obj\Debug\net8.0\ClinicFlow.Entities.AssemblyInfo.cs
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.Entities\obj\Debug\net8.0\ClinicFlow.Entities.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.Entities\obj\Debug\net8.0\ClinicFlow.Entities.dll
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.Entities\obj\Debug\net8.0\refint\ClinicFlow.Entities.dll
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.Entities\obj\Debug\net8.0\ClinicFlow.Entities.pdb
+C:\Users\Asus\source\repos\ClinicFlow\ClinicFlow.Entities\obj\Debug\net8.0\ref\ClinicFlow.Entities.dll
