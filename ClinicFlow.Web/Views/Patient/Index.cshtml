@@ -1,0 +1,47 @@
+@model List<ClinicFlow.Entities.Entities.Patient>
+
+@{
+    ViewData["Title"] = "Hasta Yönetimi";
+}
+
+<h2>Hasta Yönetimi</h2>
+
+<a asp-controller="Patient"
+   asp-action="Create"
+   class="btn btn-primary mb-3">
+    Yeni Hasta Ekle
+</a>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Success"]
+    </div>
+}
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Hasta No</th>
+            <th>TC Kimlik No</th>
+            <th>Ad</th>
+            <th>Soyad</th>
+            <th>Telefon</th>
+            <th>E-posta</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var patient in Model)
+        {
+            <tr>
+                <td>@patient.Id</td>
+                <td>@patient.IdentityNumber</td>
+                <td>@patient.FirstName</td>
+                <td>@patient.LastName</td>
+                <td>@patient.Phone</td>
+                <td>@patient.Email</td>
+            </tr>
+        }
+    </tbody>
+</table>
