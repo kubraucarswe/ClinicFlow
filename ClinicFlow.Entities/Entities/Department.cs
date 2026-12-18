@@ -16,7 +16,7 @@ namespace ClinicFlow.Entities.Entities
 
         public int HospitalId { get; set; }
 
-        public Hospital Hospital { get; set; }
+        public Hospital Hospital { get; set; } = null!;
 
         public bool IsActive { get; set; }
 

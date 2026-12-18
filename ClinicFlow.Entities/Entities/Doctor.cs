@@ -22,7 +22,7 @@ namespace ClinicFlow.Entities.Entities
 
         public int DepartmentId { get; set; }
 
-        public Department Department { get; set; }
+        public Department Department { get; set; } =null!;
 
         public bool IsActive { get; set; }
 
