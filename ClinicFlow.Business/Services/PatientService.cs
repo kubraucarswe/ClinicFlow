@@ -18,6 +18,14 @@ namespace ClinicFlow.Business.Services
             return await _patientRepository.GetAllAsync();
         }
 
+        public async Task<List<Patient>> SearchPatientsAsync(string searchTerm)
+        {
+            if (string.IsNullOrWhiteSpace(searchTerm))
+                return await _patientRepository.GetAllAsync();
+
+            return await _patientRepository.SearchAsync(searchTerm.Trim());
+        }
+
         public async Task<Patient?> GetPatientByIdAsync(int id)
         {
             if (id <= 0)

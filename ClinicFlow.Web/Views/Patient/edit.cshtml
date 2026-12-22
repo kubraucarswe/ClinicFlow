@@ -1,0 +1,62 @@
+@model ClinicFlow.Entities.Entities.Patient
+
+@{
+    ViewData["Title"] = "Hasta Güncelle";
+}
+
+<h2>Hasta Bilgilerini Güncelle</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="Id" />
+
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div class="mb-3">
+        <label asp-for="IdentityNumber">TC Kimlik No</label>
+        <input asp-for="IdentityNumber" class="form-control" readonly />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="FirstName">Ad</label>
+        <input asp-for="FirstName" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="LastName">Soyad</label>
+        <input asp-for="LastName" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="DateOfBirth">Doğum Tarihi</label>
+        <input asp-for="DateOfBirth" type="date" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Gender">Cinsiyet</label>
+        <select asp-for="Gender" class="form-control">
+            <option value="Kadın">Kadın</option>
+            <option value="Erkek">Erkek</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Phone">Telefon</label>
+        <input asp-for="Phone" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Email">E-posta</label>
+        <input asp-for="Email" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Address">Adres</label>
+        <textarea asp-for="Address" class="form-control"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-success">Güncelle</button>
+
+    <a asp-action="Index" class="btn btn-secondary">İptal</a>
+
+</form>

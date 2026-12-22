@@ -6,6 +6,8 @@ namespace ClinicFlow.DataAccess.Repositories
     {
         Task<List<Patient>> GetAllAsync();
 
+        Task<List<Patient>> SearchAsync(string searchTerm);
+
         Task<Patient?> GetByIdAsync(int id);
 
         Task AddAsync(Patient patient);

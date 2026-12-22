@@ -20,6 +20,17 @@ namespace ClinicFlow.DataAccess.Repositories
                 .AsNoTracking()
                 .ToListAsync();
         }
+        // Hasta arama
+        public async Task<List<Patient>> SearchAsync(string searchTerm)
+        {
+            return await _context.Patients
+                .AsNoTracking()
+                .Where(p =>
+                    p.FirstName.Contains(searchTerm) ||
+                    p.LastName.Contains(searchTerm) ||
+                    p.IdentityNumber.Contains(searchTerm))
+                .ToListAsync();
+        }
 
         // ID ile hasta getir
         public async Task<Patient?> GetByIdAsync(int id)

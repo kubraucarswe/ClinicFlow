@@ -6,6 +6,8 @@ namespace ClinicFlow.Business.Interfaces
     {
         Task<List<Patient>> GetAllPatientsAsync();
 
+        Task<List<Patient>> SearchPatientsAsync(string searchTerm);
+
         Task<Patient?> GetPatientByIdAsync(int id);
 
         Task AddPatientAsync(Patient patient);
