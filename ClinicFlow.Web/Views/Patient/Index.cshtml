@@ -28,6 +28,7 @@
             <th>Soyad</th>
             <th>Telefon</th>
             <th>E-posta</th>
+            <th>İşlemler</th>
         </tr>
     </thead>
 
@@ -41,6 +42,15 @@
                 <td>@patient.LastName</td>
                 <td>@patient.Phone</td>
                 <td>@patient.Email</td>
+                <td>
+                    <a asp-controller="Patient"
+                    asp-action="Edit"
+                    asp-route-id="@patient.Id"
+                    class="btn btn-warning btn-sm">
+                        Güncelle
+                    </a>
+                </td>
+                
             </tr>
         }
     </tbody>
