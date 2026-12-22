@@ -1,4 +1,7 @@
+using ClinicFlow.Business.Interfaces;
+using ClinicFlow.Business.Services;
 using ClinicFlow.DataAccess.Context;
+using ClinicFlow.DataAccess.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -7,6 +10,10 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<ClinicFlowDbContext>(options =>
     options.UseSqlServer(
         builder.Configuration.GetConnectionString("DefaultConnection")));
+
+// Dependency Injection kayıtları
+builder.Services.AddScoped<IPatientRepository, PatientRepository>();
+builder.Services.AddScoped<IPatientService, PatientService>();
 
 // MVC servisleri
 builder.Services.AddControllersWithViews();
