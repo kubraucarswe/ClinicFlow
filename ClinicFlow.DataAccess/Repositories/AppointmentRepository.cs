@@ -35,7 +35,6 @@ namespace ClinicFlow.DataAccess.Repositories
         public async Task AddAsync(Appointment appointment)
         {
             appointment.CreatedAt = DateTime.Now;
-
             await _context.Appointments.AddAsync(appointment);
             await _context.SaveChangesAsync();
         }

@@ -29,6 +29,16 @@ namespace ClinicFlow.DataAccess.Repositories
                 .FirstOrDefaultAsync(s => s.Id == id);
         }
 
+        public async Task<DoctorSchedule?> GetByDoctorAndDayAsync(
+            int doctorId,
+            DayOfWeek dayOfWeek)
+        {
+            return await _context.DoctorSchedules
+                .FirstOrDefaultAsync(s =>
+                    s.DoctorId == doctorId &&
+                    s.DayOfWeek == dayOfWeek);
+        }
+
         public async Task AddAsync(DoctorSchedule schedule)
         {
             _context.DoctorSchedules.Add(schedule);

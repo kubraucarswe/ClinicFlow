@@ -60,7 +60,17 @@ namespace ClinicFlow.Web.Controllers
                 return View(appointment);
             }
 
-            await _appointmentService.CreateAsync(appointment);
+            var result = await _appointmentService.CreateAsync(appointment);
+
+            if (!result)
+            {
+                ModelState.AddModelError(
+                    string.Empty,
+                    "Randevu oluşturulamadı. Doktorun çalışma saatlerini veya mevcut randevularını kontrol edin.");
+
+                await LoadDropdownsAsync();
+                return View(appointment);
+            }
 
             TempData["Success"] = "Randevu başarıyla oluşturuldu.";
 
@@ -98,7 +108,17 @@ namespace ClinicFlow.Web.Controllers
                 return View(appointment);
             }
 
-            await _appointmentService.UpdateAsync(appointment);
+            var result = await _appointmentService.UpdateAsync(appointment);
+
+            if (!result)
+            {
+                ModelState.AddModelError(
+                    string.Empty,
+                    "Randevu güncellenemedi. Doktorun çalışma saatlerini veya mevcut randevularını kontrol edin.");
+
+                await LoadDropdownsAsync();
+                return View(appointment);
+            }
 
             TempData["Success"] = "Randevu başarıyla güncellendi.";
 
