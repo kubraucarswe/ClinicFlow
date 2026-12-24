@@ -1,0 +1,82 @@
+@model ClinicFlow.Entities.Entities.Appointment
+
+@{
+    ViewData["Title"] = "Randevu Düzenle";
+}
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-warning">
+            <h4>Randevu Düzenle</h4>
+        </div>
+
+        <div class="card-body">
+            <form asp-action="Edit" method="post">
+
+                <input type="hidden" asp-for="Id" />
+
+                <div asp-validation-summary="ModelOnly"
+                     class="alert alert-danger mb-3"></div>
+
+                <div class="mb-3">
+                    <label class="form-label">Hasta</label>
+                    <select asp-for="PatientId"
+                            asp-items="ViewBag.Patients"
+                            class="form-select">
+                        <option value="">Hasta Seçiniz</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Doktor</label>
+                    <select asp-for="DoctorId"
+                            asp-items="ViewBag.Doctors"
+                            class="form-select">
+                        <option value="">Doktor Seçiniz</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="AppointmentDate"
+                           class="form-label">Randevu Tarihi ve Saati</label>
+
+                    <input asp-for="AppointmentDate"
+                           type="datetime-local"
+                           class="form-control"
+                           value="@Model.AppointmentDate.ToString("yyyy-MM-ddTHH:mm")" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Description"
+                           class="form-label">Açıklama</label>
+
+                    <textarea asp-for="Description"
+                              class="form-control"
+                              rows="3"></textarea>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Status" class="form-label">
+                        Randevu Durumu
+                    </label>
+
+                    <select asp-for="Status"
+                            asp-items="Html.GetEnumSelectList<ClinicFlow.Entities.Entities.AppointmentStatus>()"
+                            class="form-select">
+                    </select>
+                </div>
+
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-success">
+                        Değişiklikleri Kaydet
+                    </button>
+
+                    <a asp-action="Index" class="btn btn-secondary">
+                        Vazgeç
+                    </a>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>
