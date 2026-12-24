@@ -15,5 +15,9 @@ namespace ClinicFlow.DataAccess.Repositories
         Task DeleteAsync(int id);
 
         Task<List<Doctor>> SearchAsync(string searchTerm);
+
+        Task<List<Doctor>> GetInactiveDoctorsAsync();
+
+        Task ActivateAsync(int id);
     }
 }

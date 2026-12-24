@@ -15,5 +15,9 @@ namespace ClinicFlow.Business.Interfaces
         Task DeleteDoctorAsync(int id);
 
         Task<List<Doctor>> SearchDoctorsAsync(string searchTerm);
+
+        Task<List<Doctor>> GetInactiveDoctorsAsync();
+
+        Task ActivateDoctorAsync(int id);
     }
 }

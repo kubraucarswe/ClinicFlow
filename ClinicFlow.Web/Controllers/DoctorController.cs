@@ -118,6 +118,26 @@ namespace ClinicFlow.Web.Controllers
 
             return RedirectToAction(nameof(Index));
         }
+        // Pasif doktorları listeleme
+        [HttpGet]
+        public async Task<IActionResult> InactiveDoctors()
+        {
+            var doctors = await _doctorService.GetInactiveDoctorsAsync();
+
+            return View(doctors);
+        }
+
+        // Doktoru tekrar aktif etme
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Activate(int id)
+        {
+            await _doctorService.ActivateDoctorAsync(id);
+
+            TempData["Success"] = "Doktor tekrar aktif edildi.";
+
+            return RedirectToAction(nameof(InactiveDoctors));
+        }
 
         // Bölüm listesini dropdown için hazırlama
         private async Task LoadDepartmentsAsync()

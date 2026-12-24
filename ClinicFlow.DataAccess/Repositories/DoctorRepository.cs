@@ -80,5 +80,26 @@ namespace ClinicFlow.DataAccess.Repositories
                      d.LicenseNumber.Contains(searchTerm)))
                 .ToListAsync();
         }
+        public async Task<List<Doctor>> GetInactiveDoctorsAsync()
+        {
+            return await _context.Doctors
+                .Include(d => d.Department)
+                .Where(d => !d.IsActive)
+                .AsNoTracking()
+                .ToListAsync();
+        }
+
+        public async Task ActivateAsync(int id)
+        {
+            var doctor = await _context.Doctors
+                .FirstOrDefaultAsync(d => d.Id == id);
+
+            if (doctor == null)
+                return;
+
+            doctor.IsActive = true;
+
+            await _context.SaveChangesAsync();
+        }
     }
 }

@@ -88,5 +88,15 @@ namespace ClinicFlow.Business.Services
 
             return await _doctorRepository.SearchAsync(searchTerm.Trim());
         }
+
+        public async Task<List<Doctor>> GetInactiveDoctorsAsync()
+        {
+            return await _doctorRepository.GetInactiveDoctorsAsync();
+        }
+
+        public async Task ActivateDoctorAsync(int id)
+        {
+            await _doctorRepository.ActivateAsync(id);
+        }
     }
 }

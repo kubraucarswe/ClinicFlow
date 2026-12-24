@@ -6,8 +6,15 @@
 
 <div class="container mt-4">
 
-    <div class="d-flex justify-content-between align-items-center mb-4">
-        <h2>Doktor Yönetimi</h2>
+   <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Doktor Yönetimi</h2>
+
+    <div class="d-flex gap-2">
+        <a asp-controller="Doctor"
+           asp-action="InactiveDoctors"
+           class="btn btn-outline-secondary">
+            Pasif Doktorlar
+        </a>
 
         <a asp-controller="Doctor"
            asp-action="Create"
@@ -15,6 +22,7 @@
             + Yeni Doktor Ekle
         </a>
     </div>
+</div>
 
     @if (TempData["Success"] != null)
     {
